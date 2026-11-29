@@ -12,7 +12,7 @@ $: s("white").seg(4).lpf(10000).room(2).size(2).gain(.4).o(6)
 
 $: s("supersaw").n("<0 2 3 4>").scale("g2:minor").trans("0,-12,-24")
   .struct("[x!2 x@2]*4")
-  .unison(7).detune(.8)
+  .unison(7).detune(.8).spread(.85)
   .lpf(60).lpenv(slider(7.965, 0, 9)).lpq(2).lps(.16).lpd(.2)
   .dist("2.5:.5")
   .compressor("-3:20:10")
