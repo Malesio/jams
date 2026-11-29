@@ -24,6 +24,7 @@ $: s("saw").n("<4 5 3 [2 1]>".sub("[0@2 <4 3 -2 1> 0]")).scale("g5:minor").trans
   .ply("[1@2 2 1]")
   .dec(.15).sus(0).rel(0)
   .penv(36).patt(.003).pdec(.03)
+  .fm(3).fmwave("crackle")
   .unison(7).detune(.2)
   .bpf(1000).bpq(.9)
   .chebyshev("2.5:.6")
